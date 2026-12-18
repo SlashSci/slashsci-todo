@@ -25,7 +25,7 @@
 
 ## 安装
 
-**Mac**：下载 `SlashSci.Todo_<版本>_aarch64.zip`，解压后把 `SlashSci Todo.app` 拖进「应用程序」。安装包未经 Apple 公证：第一次打开时如果提示无法验证开发者，到「系统设置 → 隐私与安全性」点「仍要打开」。
+**Mac**：下载 `SlashSci.Todo_<版本>_aarch64.dmg`，打开后把 SlashSci Todo 拖进「应用程序」。安装包未经 Apple 公证：第一次打开时如果提示无法验证开发者，到「系统设置 → 隐私与安全性」点「仍要打开」。
 
 **Windows**：下载 `SlashSci.Todo_<版本>_x64-setup.exe` 运行安装。安装包未签名，出现「Windows 已保护你的电脑」时，点「更多信息」，再点「仍要运行」。
 
