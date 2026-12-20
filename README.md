@@ -29,6 +29,6 @@
 
 **Windows**：下载 `SlashSci.Todo_<版本>_x64-setup.exe` 运行安装。安装包未签名，出现「Windows 已保护你的电脑」时，点「更多信息」，再点「仍要运行」。
 
-**内测码**：Todo 和 Library 同一批内测成员使用，内测码通用。还没有内测码的话，[填写候补问卷](https://xybioinfo.feishu.cn/share/base/shrcnYgv3JESRb7W4mUVEw9qzxZ)时选「想，优先体验 Todo」。
+**内测码**：Todo 和 Library 同一批内测成员使用，内测码通用。还没有内测码的话，[填写内测申请问卷](https://xybioinfo.feishu.cn/share/base/shrcnYgv3JESRb7W4mUVEw9qzxZ)时选「想，优先体验 Todo」。
 
 新版本会在软件里自动更新。
